@@ -50,10 +50,6 @@ Mathematical Engineering & AI student at ICAI (Universidad Pontificia Comillas),
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
 
-### Currently
-
-Extending [ChessVision](https://github.com/edu-tovar/ChessVision) with Miguel Troyano: improving the CNN piece classifier (my main focus), real-time operation, and on-screen move suggestions and position evaluation.
-
 ### Featured Projects
 
 **[ml-from-scratch](https://github.com/edu-tovar/ml-from-scratch)**<br>
@@ -72,4 +68,4 @@ An agent in a partially observable grid world that uses BFS planning, Bayesian b
 GPS routing over Madrid's OpenStreetMap street network, with Dijkstra, Prim and Kruskal implemented from scratch and turn-by-turn directions. Pair project with Alejandro Royo-Villanova Seguí; we both worked on every part, from the address data pipeline to the routing algorithms.
 
 **[ChessVision](https://github.com/edu-tovar/ChessVision)**<br>
-Digitises an over-the-board chess game from a single camera, combining classical computer vision (camera calibration with Zhang's method, SIFT matching) with a CNN that classifies each square. Joint project with Miguel Troyano ([@MiguelTroyano](https://github.com/MiguelTroyano)); we work on all parts together, and my focus is the CNN: a transfer-learned MobileNetV3 trained in PyTorch on the ChessReD dataset, fine-tuned on our own board and exported to ONNX for inference with OpenCV.
+Real-time digitisation of an over-the-board chess game from a single camera, combining classical computer vision (camera calibration with Zhang's method, SIFT matching, automatic board detection, hand tracking and move detection) with a CNN that classifies each square. The game is recorded with python-chess and analysed with Stockfish, showing an evaluation bar and best-move arrows. Joint project with Miguel Troyano ([@MiguelTroyano](https://github.com/MiguelTroyano)); we work on all parts together, and my focus is the CNN: a transfer-learned MobileNetV3 trained in PyTorch on the ChessReD dataset, fine-tuned on our own board and exported to ONNX for inference with OpenCV.
